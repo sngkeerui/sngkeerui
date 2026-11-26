@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi! I'm Kee Rui 👋
 
-<!--
-**sngkeerui/sngkeerui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="./sprite-export.png" width="200" alt="My pixel-art sprite">
 
-Here are some ideas to get you started:
+I'm building my programming foundations and exploring how useful software gets made.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Currently learning Java, object-oriented programming, and data structures
+- 💻 Interested in software engineering and building things people can use
+- 🌱 Learning a little more every day 
+
+## Projects
+
+- **[Tic-Tac-Toe](https://github.com/sngkeerui/tic-tac-toe)** 
